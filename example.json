@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "id": "archive-example-v1",
+  "title": "過去データ・読み込みテスト",
+  "description": "第5回の既出動画を使用した動作確認用。新規研究に含めない。サムネイルはネット接続が必要。",
+  "items": [
+    {
+      "id": "example-pair",
+      "kind": "pair",
+      "cards": [
+        {
+          "id": "3dixtHGkvqs",
+          "title": "二郎系ラーメンを食べてみたいと言った結果、真偽不明の謎ルールを吹き込まれる雪花ラミィ",
+          "image": "https://i.ytimg.com/vi/3dixtHGkvqs/mqdefault.jpg"
+        },
+        {
+          "id": "gBMD9gIJQDc",
+          "title": "二郎系ラーメン食べてみたいラミィ",
+          "image": "https://i.ytimg.com/vi/gBMD9gIJQDc/mqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "id": "example-title",
+      "kind": "title",
+      "cards": [
+        {
+          "id": "IouAyp8j0Qc",
+          "title": "モンハンコラボにぽぅぽぅがいないのをラミィちゃんのせいにしようとるするも結局ルーナイトのせいにするルーナ姫と配信中にサムネ撮影をするラミィちゃん"
+        }
+      ]
+    }
+  ]
+}
